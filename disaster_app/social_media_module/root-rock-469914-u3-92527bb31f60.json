@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "root-rock-469914-u3",
+  "private_key_id": "92527bb31f6067705bea07919a9bbb63631a9acc",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCnzgkYdLJtAmW4\nd1fLuD7RVijGa5KCUoWqY1vrd1VW0po/g2kKo11k6/52QHsmnwZ5OGnbUaiDXREI\nhREYFSBM9EDFL4LWVX/GsWmx0xALExiwokZeiG1vxT5J7sHdQbMLnz4ltVjmygFJ\nKPVF9nt+Bkyvj4Ia2qmoRg7xMY3k0yAqlBmMrkEBYmuV2t2oJ/qkRP2N4/5nM9sc\nDqTC0RLUMYUKdrMSCni8tXAcO1yEjRyR69gAA2IjjEJPiHs17wrQjQQsAQGmOnWA\nUmKbTMZEl08sidP6gu0nP8o7Ow9kR6MIszEDw0KQVMOitRvbiiNtvNfxj5skhgZD\nXceOfjRlAgMBAAECggEAHntMBiv+lFQs56EQKvKlQJAC2KZGRxOX8b9aPW/gKeUY\nPWTQ0iyiRLiksNTeOgIFokP34K3Y60He2/oWBJaj1y7ATEFo5ifCTfTAwxtYrPZT\nVBSqLTZhkL3W5oWvJBKw5DHRT3a9dzDnImPFCCgxvw8EY5ixNNEXI/jT8obCpHfV\nMYyVaDnjqA4Nb2d6X2u/FFkgYy6j53rneg+BMP/ZTBl5znicbzFjUlpq3/2+C+Oq\nCICP9BvPUkZtmtYiIGpH3HzcUrKow3Ah4XWrO7DaKwhr8r/rNJ1MPSQ6cYiMgazQ\n/Y3nfs91mGZZWLvGBn1sLOTFlnrVMUGYWxbQtjzQ6QKBgQDPZT7uLQ7I7jB/sA1M\nLCfdxyjcazPsYTBxyfLDA/XUyF+/f9uF660cvwHW44qGPNdSmSPmeB3Z5YHUTElA\ng0QUBd3/kviqzMTw5vbxCCH9wtILLvOgfh1ecL7KUtqwXUZ/3skhxxiFCw1wfAwj\nUsZuLlkZMFinZdvuMPMniqpCCQKBgQDPIYk1yRrCboShrA5KGTw7jEQ2lwH/tdF1\nX98z6u2UNAErJMlQtgKO7GmdSaToKGrPvJbXCiKrbS10/Yx2NvJJc+pg5axcrMlk\nlp1HiZtT2v6D2/URK5AiGk9mFtYHk5G80tCEXWGECbvcTUi3+Tcrl/R/9oT7LCl/\nYPCstkHGfQKBgDUm4YXxDkT4pn1TBVVsS5tPG23CG8CM9/lxpEHOlgY+hCtz/TLJ\nP8iKO1JzZmEY3qZQkR7T0fKyGx/pnSxnd98Z0ddaN1iuuhpzVv5W8z8x2tr64X1U\nVPqLMppvuZRRk2vaEPoTKHmQZ5VYdVPoNuqt/i+ycEYWmNLmwKp1o0ThAoGAPik+\nWFnmIfuw6iQMlchE/0n1Hrzq6KbUGXmQLrCOZC/HOf9sO0CkO+hPOdjkGJgolfdu\n/VIZXYECZ13ATannxIt5B2Nl+toQBpP8139AkkXipAfa4DBGrTVgJq8rxFJRJm3O\nDitIHKwfKNo4vJ2aJQcRZWXCOu7h9UxObka0LrECgYEAnYWsb+ysba6fTvk974PC\nStPkZAUBMaZ0x6IYPX3uCfAMUqAm8lGHCJBUPGdJi+Aa4JdnW38JcQwdwL1ZJC7j\nH7N55tfVxgAVZluqW0lylyqVWaxLCaOeLyLf5ouXGAI8xe/5NXxEtgdg89QtVZsx\n7qEI/ZmIBBL0j+P86aagIfw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "gemini-accessor@root-rock-469914-u3.iam.gserviceaccount.com",
+  "client_id": "108802190068488105009",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/gemini-accessor%40root-rock-469914-u3.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

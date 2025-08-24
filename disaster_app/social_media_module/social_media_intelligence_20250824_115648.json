@@ -1,0 +1,22 @@
+{
+  "status": "success",
+  "social_media_score": 80.0,
+  "disaster_info": {
+    "event_type": "landslide",
+    "location": "Kodari Road, Nepal",
+    "severity": "medium",
+    "confidence": 0.8,
+    "summary": "A landslide closed the Kodari Road connecting Nepal to China for three weeks, impacting trade.  The road has now partially reopened."
+  },
+  "evidence": {
+    "articles_analyzed": 5,
+    "source_headlines": [
+      "Equities Analysts Set Expectations for Palomar Q3 Earnings",
+      "Looking Back at the Positions on South African Apartheid Taken by Ambitious Democrats",
+      "Apple Reportedly Eyes Google Gemini To Overhaul Siri As Analysts Slam Tim Cook's AI Strategy As 'Disaster'"
+    ],
+    "latest_article_time": "2025-08-23T06:14:10Z"
+  },
+  "timestamp": "2025-08-24T11:56:48.805416",
+  "ready_for_satellite_validation": true
+}
